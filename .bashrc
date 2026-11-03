@@ -8,6 +8,7 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias journal='python3 code/journal/app.py'
+alias timefix='sudo ntpd -qg'
 PS1='\W \\$ '
 
 export PATH=$PATH:/home/ewol/.spicetify
